@@ -45,7 +45,7 @@ wobei $g$ die Aktivierungsfunktion, $W_x$ und $W_y$ die Gewichtsmatrizen und $\m
 -   k2: Beschreibe die Funktionsweise einer RNN-Zelle
 -   k2: Stelle eine RNN-Zelle graphisch dar
 -   k2: Stelle ein RNN-Modell graphisch dar (entlang der Zeitachse aufgerollt)
--   k3: Berechne die Anzahl der Parameter einer einfahcen RNN-Schicht
+-   k3: Berechne die Anzahl der Parameter einer einfachen RNN-Schicht
 :::
 
 ::: readings
