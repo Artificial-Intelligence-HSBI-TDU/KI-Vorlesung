@@ -51,6 +51,3 @@ wobei $g$ die Aktivierungsfunktion, $W_x$ und $W_y$ die Gewichtsmatrizen und $\m
 ::: readings
 -   @Geron2023: Kapitel 15
 :::
-
-
-<a id="quelle1"></a>Géron, A.: ["Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/). O'Reilly, 2023.
