@@ -66,7 +66,7 @@ $3 \times 1$. Aus Gründen der Übersichtlichkeit steht jeweils eine einzelne Ka
 stellvertretend für alle Verbindungen der jeweiligen Matrix.
 
 ::: readings
--   @Geron2023: Kapitel 15
+-   [@Geron2023]: Kapitel 15
 :::
 
 ::: outcomes
