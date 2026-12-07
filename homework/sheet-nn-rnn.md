@@ -56,8 +56,8 @@ Sequence-to-Vector-RNNs? [@Geron2023]
 
 # NN.RNNs.04: Coding-Challenge 1
 
-Trainieren Sie ein Klassifikationsmodell (RNN) für den SketchRNN-Datensatz, der als
-TensorFlow-Datasets zur Verfügung steht. [@Geron2023]
+Trainieren Sie ein Klassifikationsmodell (RNN) für den SketchRNN-Datensatz, der als
+TensorFlow-Datasets zur Verfügung steht. [@Geron2023]
 
 *Tip*: Für Lösungshinweise siehe [zugehöriges
 Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb)
@@ -72,15 +72,15 @@ Ganzzahlen, die jeweils einem Notenindex auf einem Klavier entsprechen (ausgenom
 Wert 0, der bedeutet, dass keine Note gespielt wird).
 
 Trainieren Sie ein RNN, das den nächsten Zeitschritt (vier Noten) vorhersagen kann,
-wenn es eine Sequenz von Zeitschritten für einen Choral erhält.
+wenn es eine Sequenz von Zeitschritten für einen Choral erhält.
 
 Verwenden Sie dieses Modell, um Bach-ähnliche Musik zu erzeugen - jeweils eine Note
 nach der anderen: Sie können dazu dem Modell den Anfang eines Chorals mitgeben und
 es bitten, den nächsten Zeitschritt vorherzusagen, diesen dann an die Eingabesequenz
 anhängen, das Model nach der nächsten Note fragen und so weiter.
 
-Schauen Sie sich auch Googles Coconet-Modell (https://homl.info/coconet) an, das für
-ein kleines Google-Doodle über Bach verwendet wurde. [@Geron2023]
+Schauen Sie sich auch Googles Coconet-Modell (https://homl.info/coconet) an, das für
+ein kleines Google-Doodle über Bach verwendet wurde. [@Geron2023]
 
 *Tip*: Für Lösungshinweise siehe [zugehöriges
 Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb)
