@@ -32,14 +32,14 @@ und begründen Sie kurz Ihre Wahl. Was ist die Eingabe, was die Ausgabe?.
     Melodie komponiert.
 7.  Spracherkennung: Ein Audiosignal soll in Text umgewandelt werden.
 8.  Videoklassifikation: Ein Video soll einer Kategorie zugeordnet werden (z. B.
-    „Fußball", „Kochen").
+    "Fußball", "Kochen").
 9.  Frage-Antwort-System bzw. Chatbot: Auf eine Nutzerfrage wird eine Antwort
     formuliert.
 10. Erkennung benannter Entitäten (Named Entity Recognition): Für jedes Wort eines
     Textes wird bestimmt, ob es zu einer Person, einem Ort oder einer Organisation
     gehört.
-11. Anomalieerkennung bei Sensordaten: Ein Sensorverlauf wird als „normal" oder
-    „auffällig" klassifiziert.
+11. Anomalieerkennung bei Sensordaten: Ein Sensorverlauf wird als "normal" oder
+    "auffällig" klassifiziert.
 12. Zeitreihen-Vorhersage: Aus der Temperatur der letzten 7 Tage soll die Temperatur
     der nächsten 3 Tage vorhergesagt werden.
 
@@ -52,12 +52,12 @@ many-to-many-Struktur nicht geeignet?
 
 Sie wollen ein tiefes Sequence-to-Sequence-RNN bauen. Für welche RNN-Schichten
 sollte `return_sequences=True` gesetzt werden? Wie ist es bei
-Sequence-to-Vector-RNNs? [(Géron, A.)](#quelle1)
+Sequence-to-Vector-RNNs? [@Geron2023]
 
 # NN.RNNs.04: Coding-Challenge 1
 
 Trainieren Sie ein Klassifikationsmodell (RNN) für den SketchRNN-Datensatz, der als
-TensorFlow-Datasets zur Verfügung steht. [(Géron, A.)](#quelle1)
+TensorFlow-Datasets zur Verfügung steht. [@Geron2023]
 
 *Tip*: Für Lösungshinweise siehe [zugehöriges
 Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb)
@@ -74,21 +74,14 @@ Wert 0, der bedeutet, dass keine Note gespielt wird).
 Trainieren Sie ein RNN, das den nächsten Zeitschritt (vier Noten) vorhersagen kann,
 wenn es eine Sequenz von Zeitschritten für einen Choral erhält.
 
-Verwenden Sie dieses Modell, um Bach-ähnliche Musik zu erzeugen -- jeweils eine Note
+Verwenden Sie dieses Modell, um Bach-ähnliche Musik zu erzeugen - jeweils eine Note
 nach der anderen: Sie können dazu dem Modell den Anfang eines Chorals mitgeben und
 es bitten, den nächsten Zeitschritt vorherzusagen, diesen dann an die Eingabesequenz
 anhängen, das Model nach der nächsten Note fragen und so weiter.
 
-Schauen Sie sich auch Googles Coconet- Modell (https://homl.info/coconet) an, das
-für ein kleines Google-Doodle über Bach verwendet wurde. [(Géron, A.)](#quelle1)
+Schauen Sie sich auch Googles Coconet-Modell (https://homl.info/coconet) an, das für
+ein kleines Google-Doodle über Bach verwendet wurde. [@Geron2023]
 
 *Tip*: Für Lösungshinweise siehe [zugehöriges
 Notebook](https://github.com/ageron/handson-ml3/blob/main/15_processing_sequences_using_rnns_and_cnns.ipynb)
 in der [Github-Repo zum Buch](https://github.com/ageron/handson-ml3/tree/main).
-
-`<br>`{=html}
-
-`<a id="quelle1">`{=html}`</a>`{=html}Géron, A.: ["Hands-On Machine Learning with
-Scikit-Learn, Keras, and
-TensorFlow"](https://learning.oreilly.com/library/view/hands-on-machine-learning/9781098125967/).
-O'Reilly, 2023.
