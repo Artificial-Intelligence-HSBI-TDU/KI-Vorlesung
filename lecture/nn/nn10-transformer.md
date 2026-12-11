@@ -34,6 +34,4 @@ Der Transformer nutzt eine klassische **Encoder-Decoder-Struktur**, bei der der 
 -   k2: Beschreiben, wie die Attention-Scores berechnet werden.
 -   k2: Das zentrale Problem benennen, das der Attention-Mechanismus löst.
 -   k2: Den Zusammenhang zwischen Attention und Alignment erläutern. Hinweis: eine Query „schaut“ auf die Values, i.e. „The Query attends to the values“.
--   k3: TODO
--   k3: TODO
 :::
